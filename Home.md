@@ -14,7 +14,7 @@ Esta Wiki tiene como objetivo documentar tanto la arquitectura técnica como las
 * [🧭 Roadmap de mejoras](https://github.com/Franky1764/eva2_ferremas/wiki/Roadmap-(Futuras-Mejoras))
   Lista de funcionalidades planificadas y mejoras pendientes.
 
-##📌 Resumen del Proyecto
+## 📌 Resumen del Proyecto
 
 * 🔗 Integración con WebPay Plus para pagos reales (modo test)
 
